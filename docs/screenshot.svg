@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Side Hustle Hub demo preview">
+<rect width="1200" height="675" fill="#FFF8F0"/>
+<circle cx="1120" cy="40" r="190" fill="#FDEBD7"/>
+<circle cx="60" cy="650" r="150" fill="#FDEBD7"/>
+<rect x="56" y="48" width="14" height="86" rx="7" fill="#C2620A"/>
+<text x="92" y="96" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#171310">Side Hustle Hub</text>
+<text x="94" y="130" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#5C5248">Arabic RTL offline PWA that filters side-hustle ideas by cost, time and speed</text>
+<rect x="876" y="56" width="268" height="40" rx="20" fill="#171310"/>
+<text x="1010" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#FFF8F0">Demo — synthetic data</text>
+<rect x="56" y="162" width="1088" height="436" rx="24" fill="#FFFFFF" stroke="#EADBC8" stroke-width="2"/>
+<rect x="88" y="192" width="248" height="104" rx="16" fill="#FDEBD7"/>
+<text x="212" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#C2620A">30</text>
+<text x="212" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">Egypt / GCC ideas</text><rect x="356" y="192" width="248" height="104" rx="16" fill="#FDEBD7"/>
+<text x="480" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#C2620A">26</text>
+<text x="480" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">zero start cost</text><rect x="624" y="192" width="248" height="104" rx="16" fill="#FDEBD7"/>
+<text x="748" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#C2620A">22</text>
+<text x="748" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">match 60 min/day filter</text><rect x="892" y="192" width="220" height="104" rx="16" fill="#FDEBD7"/>
+<text x="1002" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#C2620A">21/21</text>
+<text x="1002" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">tests passing</text><text x="96" y="348" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#171310">Top ranked for 60 min/day · zero cost · first income ≤ 30 days</text><text x="96" y="392" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#171310">1. Clinic social-media setup</text>
+<text x="560" y="392" font-family="Arial, sans-serif" font-size="18" fill="#5C5248">60 min/day · 7–14 days</text>
+<text x="1104" y="392" text-anchor="end" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#C2620A">85/100</text>
+<rect x="96" y="404" width="1008" height="10" rx="5" fill="#F1E4D3"/><rect x="96" y="404" width="856" height="10" rx="5" fill="#C2620A"/><text x="96" y="452" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#171310">2. WhatsApp booking management</text>
+<text x="560" y="452" font-family="Arial, sans-serif" font-size="18" fill="#5C5248">60 min/day · 7–14 days</text>
+<text x="1104" y="452" text-anchor="end" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#C2620A">85/100</text>
+<rect x="96" y="464" width="1008" height="10" rx="5" fill="#F1E4D3"/><rect x="96" y="464" width="856" height="10" rx="5" fill="#C2620A"/><text x="96" y="512" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#171310">3. Canva posts for shops &amp; cafés</text>
+<text x="560" y="512" font-family="Arial, sans-serif" font-size="18" fill="#5C5248">30 min/day · 7–14 days</text>
+<text x="1104" y="512" text-anchor="end" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#C2620A">85/100</text>
+<rect x="96" y="524" width="1008" height="10" rx="5" fill="#F1E4D3"/><rect x="96" y="524" width="856" height="10" rx="5" fill="#C2620A"/><text x="96" y="572" font-family="Arial, sans-serif" font-size="16" fill="#7A6A5C">Score = speed to first income 35 + zero cost 20 + time fit 20 + skill fit 25 · Arabic RTL offline PWA</text>
+<text x="56" y="640" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#7A6A5C">Real run: node tests/test.js → 21 passed, 0 failed · UI is Arabic; labels translated here</text>
+<text x="1144" y="640" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#C2620A">Enjy Alkady · AI Operations</text>
+</svg>
